@@ -1,0 +1,343 @@
+2025-10-22T10:56:29.891506Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-10-22T10:56:29.918026Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:15] ===== 双机械臂控制系统启动 =====
+2025-10-22T10:56:29.918129Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:17] 连接左臂机器人: 192.168.58.3
+2025-10-22T10:56:30.925326Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:20] 连接右臂机器人: 192.168.58.2
+2025-10-22T10:56:31.979783Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:26] left_robot速度: 3
+2025-10-22T10:56:31.980222Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:27] right_robot速度: 3
+2025-10-22T10:56:31.980557Z[INFO][src/stark/config.rs:30] Logging initialized with level: Info
+2025-10-22T10:56:31.980783Z[INFO][src/stark/config.rs:42] StarkSDK initialized, fw_type: Revo1Basic, protocol_type: Modbus
+2025-10-22T10:56:31.980983Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:55] 打开左手设备: /dev/ttyUSB0
+2025-10-22T10:56:31.987855Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:58] 打开右手设备: /dev/ttyUSB1
+2025-10-22T10:56:31.990502Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-22T10:56:31.990881Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-22T10:56:31.991883Z[WARNING][/home/yongle/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-modbus-0.16.1/src/codec/rtu.rs:265] Failed to decode response frame: Invalid function code: 0xF0
+2025-10-22T10:56:32.005086Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-10-22T10:56:32.093290Z[WARNING][src/modbus/modbus_ctx.rs:738] slave[1] write_single_register(address: 1002, value: 3) timeout, retry 0/3
+2025-10-22T10:56:32.099911Z[WARNING][/home/yongle/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-modbus-0.16.1/src/codec/rtu.rs:72] Successfully decoded frame after dropping 1 byte(s): [FC]
+2025-10-22T10:56:32.107034Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-10-22T10:56:32.107456Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:19] 键盘注册的机器人：[<Robot.RPC object at 0x7f9c72bbc430>, <Robot.RPC object at 0x7f9c72bbfbb0>]
+2025-10-22T10:56:32.107640Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:31] 机械臂控制器已注册到键盘控制器
+2025-10-22T10:56:32.107899Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:65] 启动键盘监听器
+2025-10-22T10:56:32.108036Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:76] 
+        === 机械臂控制系统操作指南 ===
+        按键功能:
+        - 0: 继续机械臂运动
+        - 7: 暂停机械臂运动
+        - 8: 终止机械臂运动
+        - Q: 退出程序
+        
+2025-10-22T10:56:32.109355Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:66] ===== 阀门操作状态机启动 =====
+2025-10-22T10:56:32.109784Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:89] 初始状态: 系统准备就绪
+2025-10-22T10:56:32.110062Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: INIT -> APPROACH_VALVE
+2025-10-22T10:56:32.213588Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:94] ===== 状态: 接近阀门 =====
+2025-10-22T10:56:32.218956Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:95] APPROACH_POS_LEFT阀门点位: [152.647, -376.968, 578.17, -118.288, -43.776, -157.63]
+2025-10-22T10:56:32.235291Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:96] APPROACH_POS_RIGHT阀门点位: [-152.237, -367.707, 565.646, -115.048, 50.056, 153.939]
+2025-10-22T10:56:32.248816Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:99] ===== 创建arm_task =====
+2025-10-22T10:56:32.259537Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:110] ===== 创建hand_task =====
+2025-10-22T10:56:32.270280Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:114] ===== 启动arm_task、hand_task =====
+2025-10-22T10:56:32.270690Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-10-22T10:56:33.282998Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:107] 手部预抓任务开始执行
+2025-10-22T10:56:33.283615Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.299871Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-22T10:56:33.311267Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:33.316789Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-22T10:56:33.327766Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:33.388817Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-22T10:56:33.403407Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-22T10:56:33.543517Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-22T10:56:33.553550Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-22T10:56:33.566040Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:79] 开始pre_grasp运动...
+2025-10-22T10:56:33.763361Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.792338Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.798872Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:69] 左臂结果: 0 | 右臂结果: 0
+2025-10-22T10:56:33.825028Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.857804Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.900408Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.917818Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.950637Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:33.994315Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.016195Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.047365Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.073487Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:34.079295Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.089939Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:34.115387Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.125406Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:34.151945Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.162062Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:34.172881Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:34.178005Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.193519Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:34.209263Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.214518Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:34.230592Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.272065Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:34.282592Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:34.287879Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:34.562536Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.051700Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.084309Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.090364Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.102297Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.117708Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.165534Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.175846Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.211949Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.217608Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.234483Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.240110Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.277107Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.304000Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.335882Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.365110Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.411514Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.433169Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.454510Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.487030Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.501137Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.519264Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.524981Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.541586Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.546900Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.575858Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.595704Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.606473Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.606581Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.615525Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.642220Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.652482Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.668875Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.684628Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.685567Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.685688Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.697192Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.702425Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.702705Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.733393Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.764232Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.774583Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.774962Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.785796Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.791569Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.803357Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.819501Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.835150Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.845675Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.857307Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.890531Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.902886Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.908302Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:35.927119Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.942542Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:35.986130Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:35.997271Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.013195Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.066384Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.080870Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.080979Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.121566Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.143012Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.165323Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.191191Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.202484Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.213528Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.218776Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.243082Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.264504Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.269820Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.277243Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.305026Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.305136Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.315470Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.326547Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.337507Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-started
+2025-10-22T10:56:36.345784Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: 
+2025-10-22T10:56:36.355796Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.372059Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.377850Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.388878Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.394804Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.422101Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.457759Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.475449Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.475532Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.475993Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.476068Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.487108Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.510568Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.517785Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.518057Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.540682Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.546076Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.546167Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.565536Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.576438Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.597672Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.602834Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.602884Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.602926Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.608634Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.614728Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.625796Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.636702Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.636877Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.653325Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.658722Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.658926Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.675493Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.697039Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.727699Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.727895Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.754499Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.759779Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.792451Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.798078Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:36.803665Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.825214Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.825442Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:36.863427Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:36.962984Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.045585Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.067232Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.100093Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.105771Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.138746Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.160340Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.197988Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.208768Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.222656Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.228123Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.228467Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.239507Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.254886Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.265522Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.265644Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.265829Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.270926Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.270970Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.271007Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.276845Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.282473Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.282515Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.287929Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.298739Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.309518Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.320888Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.341598Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.347168Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.347594Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.381983Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.393093Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.412746Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.418375Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.434461Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.434505Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.439875Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.450455Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.450495Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.450528Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.456241Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.461386Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.484198Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.494663Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.500385Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.522571Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.533660Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.538861Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.539033Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:84] pre_grasp运动完成...
+2025-10-22T10:56:37.563766Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.612695Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.624050Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.629315Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.646005Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.683293Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.711466Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.711775Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.770159Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.770276Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.803199Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.809346Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.843091Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.877761Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.910360Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.947110Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:37.952912Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.974435Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.980168Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.980354Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:37.980491Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:37.996524Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.023006Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.028382Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.039037Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.054797Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.066712Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.066952Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.067039Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.067186Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.095217Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.112211Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.112337Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.117984Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.124341Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.129778Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.146214Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.160089Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.160252Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.186313Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.196978Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.223468Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.229108Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.229326Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.250115Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.260762Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.283253Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.288667Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.310110Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.310407Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.327332Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-10-22T10:56:38.338959Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.347483Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-10-22T10:56:38.358135Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:38.384837Z[ERROR][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-10-22T10:56:39.594106Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: APPROACH_VALVE -> GRASP_VALVE
+2025-10-22T10:56:39.709164Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:133] ===== 状态: 抓取阀门 1 =====
+2025-10-22T10:56:39.739596Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-22T10:56:39.761665Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-22T10:56:39.836785Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-22T10:56:39.848037Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-22T10:56:39.905345Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-22T10:56:39.905590Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-22T10:56:39.905673Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:86] 开始grasp运动...
+2025-10-22T10:56:40.265404Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:53] ===== 系统清理 =====
+2025-10-22T10:56:40.270937Z[ERROR][/usr/lib/python3.10/asyncio/base_events.py:1758] unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<main() done, defined at /home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:12> exception=AttributeError("'RPC' object has no attribute 'CloseRPC'")>
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 636, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 603, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1871, in _run_once
+    event_list = self._selector.select(timeout)
+  File "/usr/lib/python3.10/selectors.py", line 469, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py", line 47, in main
+    await asyncio.gather(*tasks)
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py", line 54, in main
+    await asyncio.gather(
+  File "/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py", line 192, in disconnect
+    self.left_robot.CloseRPC()
+AttributeError: 'RPC' object has no attribute 'CloseRPC'
+2025-10-22T10:56:40.579659Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:69] 程序被用户中断

@@ -1,0 +1,7 @@
+2025-10-31T20:04:13.787198Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-10-31T20:04:13.926249Z[INFO][/opt/ros/noetic/lib/python3/dist-packages/rospy/topics.py:1132] topicmanager initialized
+2025-10-31T20:04:13.930120Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:15] ===== 双机械臂控制系统启动 =====
+2025-10-31T20:04:13.930306Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:17] 连接左臂机器人: 192.168.58.3
+2025-10-31T20:04:14.935756Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:20] 连接右臂机器人: 192.168.58.2
+2025-10-31T20:04:15.981364Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:26] left_robot速度: 3
+2025-10-31T20:04:15.981749Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:27] right_robot速度: 3

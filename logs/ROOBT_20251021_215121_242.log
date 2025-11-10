@@ -1,0 +1,126 @@
+2025-10-21T21:51:21.242658Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-10-21T21:51:21.269534Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:15] ===== 双机械臂控制系统启动 =====
+2025-10-21T21:51:21.269673Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:17] 连接左臂机器人: 192.168.58.3
+2025-10-21T21:51:22.273594Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:20] 连接右臂机器人: 192.168.58.2
+2025-10-21T21:51:23.318582Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:26] left_robot速度: 3
+2025-10-21T21:51:23.318708Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:27] right_robot速度: 3
+2025-10-21T21:51:23.318780Z[INFO][src/stark/config.rs:30] Logging initialized with level: Info
+2025-10-21T21:51:23.318820Z[INFO][src/stark/config.rs:42] StarkSDK initialized, fw_type: Revo1Basic, protocol_type: Modbus
+2025-10-21T21:51:23.318856Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:55] 打开左手设备: /dev/ttyUSB0
+2025-10-21T21:51:23.321111Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:58] 打开右手设备: /dev/ttyUSB1
+2025-10-21T21:51:23.323598Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:51:23.323904Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:51:23.335963Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-10-21T21:51:23.337131Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-10-21T21:51:23.337329Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:19] 键盘注册的机器人：[<Robot.RPC object at 0x7f081f920280>, <Robot.RPC object at 0x7f081f920ac0>]
+2025-10-21T21:51:23.337446Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:31] 机械臂控制器已注册到键盘控制器
+2025-10-21T21:51:23.337630Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:65] 启动键盘监听器
+2025-10-21T21:51:23.337738Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:76] 
+        === 机械臂控制系统操作指南 ===
+        按键功能:
+        - 0: 继续机械臂运动
+        - 7: 暂停机械臂运动
+        - 8: 终止机械臂运动
+        - Q: 退出程序
+        
+2025-10-21T21:51:23.338283Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:66] ===== 阀门操作状态机启动 =====
+2025-10-21T21:51:23.338416Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:89] 初始状态: 系统准备就绪
+2025-10-21T21:51:23.338519Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: INIT -> APPROACH_VALVE
+2025-10-21T21:51:23.444072Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:94] ===== 状态: 接近阀门 =====
+2025-10-21T21:51:23.444307Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:95] APPROACH_POS_LEFT阀门点位: [152.647, -376.968, 578.17, -118.288, -43.776, -157.63]
+2025-10-21T21:51:23.444394Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:96] APPROACH_POS_RIGHT阀门点位: [-152.237, -367.707, 565.646, -115.048, 50.056, 153.939]
+2025-10-21T21:51:23.444460Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:99] ===== 创建arm_task =====
+2025-10-21T21:51:23.449874Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:110] ===== 创建hand_task =====
+2025-10-21T21:51:23.455263Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:114] ===== 启动arm_task、hand_task =====
+2025-10-21T21:51:23.455416Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-10-21T21:51:24.468002Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:107] 手部预抓任务开始执行
+2025-10-21T21:51:24.483624Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:51:24.488978Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:51:24.516204Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:51:24.558783Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:51:24.600881Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:51:24.633703Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:51:24.639024Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:79] 开始pre_grasp运动...
+2025-10-21T21:51:28.517935Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:84] pre_grasp运动完成...
+2025-10-21T21:51:31.164253Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:69] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:51:32.170693Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: APPROACH_VALVE -> GRASP_VALVE
+2025-10-21T21:51:32.286320Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:133] ===== 状态: 抓取阀门 1 =====
+2025-10-21T21:51:32.323695Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:51:32.349616Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:51:32.365302Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:51:32.406782Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:51:32.444571Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:51:32.513097Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:51:32.528557Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:86] 开始grasp运动...
+2025-10-21T21:51:34.970529Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:91] grasp运动完成...
+2025-10-21T21:51:36.049414Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: GRASP_VALVE -> ROTATE_VALVE
+2025-10-21T21:51:36.159967Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:144] ===== 状态: 旋转阀门 1 =====
+2025-10-21T21:51:36.165232Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-10-21T21:52:15.174298Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:52:15.184805Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_VALVE -> RELEASE_VALVE
+2025-10-21T21:52:15.305735Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:156] ===== 状态: 释放阀门 1 =====
+2025-10-21T21:52:15.342069Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:52:15.347636Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:52:15.395464Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:52:15.431825Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:52:15.484833Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:52:15.505574Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:52:15.515915Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:93] 开始pre_release运动...
+2025-10-21T21:52:15.526200Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:94] PRE_RELEASE_POS:[20, 100, 30, 30, 0, 0]
+2025-10-21T21:52:17.842866Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:99] pre_release运动完成...
+2025-10-21T21:52:18.917187Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: RELEASE_VALVE -> MOVE_UP
+2025-10-21T21:52:19.027823Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:179] ===== 状态: 抬高手臂3cm =====
+2025-10-21T21:52:19.038339Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:83] 开始双臂协同---直线---运动...
+2025-10-21T21:52:20.600322Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:91] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:52:20.610719Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: MOVE_UP -> ROTATE_NEXT
+2025-10-21T21:52:20.731446Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:185] ===== 状态: 逆时针旋转阀门 =====
+2025-10-21T21:52:20.741831Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-10-21T21:53:06.198493Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:53:06.203836Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_NEXT -> MOVE_DOWN
+2025-10-21T21:53:06.309237Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:192] ===== 状态: 降低手臂3cm =====
+2025-10-21T21:53:06.309431Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:83] 开始双臂协同---直线---运动...
+2025-10-21T21:53:07.825433Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:91] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:53:07.830718Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: MOVE_DOWN -> GRASP_VALVE
+2025-10-21T21:53:07.951393Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:133] ===== 状态: 抓取阀门 2 =====
+2025-10-21T21:53:07.977418Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:53:07.988126Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:53:08.035896Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:53:08.068881Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:53:08.100781Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:53:08.175841Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:53:08.186357Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:86] 开始grasp运动...
+2025-10-21T21:53:10.641673Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:91] grasp运动完成...
+2025-10-21T21:53:11.756291Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: GRASP_VALVE -> ROTATE_VALVE
+2025-10-21T21:53:11.877111Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:144] ===== 状态: 旋转阀门 2 =====
+2025-10-21T21:53:11.887503Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-10-21T21:53:57.344750Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:53:57.344945Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_VALVE -> RELEASE_VALVE
+2025-10-21T21:53:57.450222Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:156] ===== 状态: 释放阀门 2 =====
+2025-10-21T21:53:57.465916Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:53:57.493486Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:53:57.530816Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:53:57.541180Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:53:57.630866Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:53:57.676833Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:53:57.692253Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:93] 开始pre_release运动...
+2025-10-21T21:53:57.702547Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:94] PRE_RELEASE_POS:[20, 100, 30, 30, 0, 0]
+2025-10-21T21:54:00.062994Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:99] pre_release运动完成...
+2025-10-21T21:54:01.121347Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: RELEASE_VALVE -> RETURN_HOME
+2025-10-21T21:54:01.236951Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:203] ===== 状态: 返回初始位置 =====
+2025-10-21T21:54:01.247474Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:206] ===== 创建arm_task =====
+2025-10-21T21:54:01.257967Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:217] ===== 创建hand_task =====
+2025-10-21T21:54:01.268390Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:221] ===== 启动arm_task、hand_task =====
+2025-10-21T21:54:01.283792Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-10-21T21:54:05.308426Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:214] 手部返回释放任务开始执行
+2025-10-21T21:54:05.324018Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:54:05.329330Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:54:05.438695Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:54:05.459518Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:54:05.523332Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:54:05.559135Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:54:05.574615Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:101] 开始release运动...
+2025-10-21T21:54:05.585035Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:102] RELEASE_POS:[0, 0, 0, 0, 0, 0]
+2025-10-21T21:54:08.580606Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:107] pre_release运动完成...
+2025-10-21T21:54:21.951772Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:69] 左臂结果: 0 | 右臂结果: 0
+2025-10-21T21:54:21.967653Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: RETURN_HOME -> COMPLETE
+2025-10-21T21:54:21.988590Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:53] ===== 系统清理 =====

@@ -1,0 +1,76 @@
+2025-10-21T21:48:13.390621Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-10-21T21:48:13.418111Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:15] ===== 双机械臂控制系统启动 =====
+2025-10-21T21:48:13.418248Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:17] 连接左臂机器人: 192.168.58.3
+2025-10-21T21:48:14.425416Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:20] 连接右臂机器人: 192.168.58.2
+2025-10-21T21:48:15.478741Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:26] left_robot速度: 3
+2025-10-21T21:48:15.479101Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:27] right_robot速度: 3
+2025-10-21T21:48:15.480812Z[INFO][src/stark/config.rs:30] Logging initialized with level: Info
+2025-10-21T21:48:15.480985Z[INFO][src/stark/config.rs:42] StarkSDK initialized, fw_type: Revo1Basic, protocol_type: Modbus
+2025-10-21T21:48:15.481158Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:55] 打开左手设备: /dev/ttyUSB0
+2025-10-21T21:48:15.485170Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:58] 打开右手设备: /dev/ttyUSB1
+2025-10-21T21:48:15.487527Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:48:15.487928Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:48:15.501757Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-10-21T21:48:15.502146Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-10-21T21:48:15.502398Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:19] 键盘注册的机器人：[<Robot.RPC object at 0x7faa8ad33d30>, <Robot.RPC object at 0x7faa8ab54a90>]
+2025-10-21T21:48:15.502546Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:31] 机械臂控制器已注册到键盘控制器
+2025-10-21T21:48:15.502784Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:65] 启动键盘监听器
+2025-10-21T21:48:15.502917Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/utils/keyboard_utils.py:76] 
+        === 机械臂控制系统操作指南 ===
+        按键功能:
+        - 0: 继续机械臂运动
+        - 7: 暂停机械臂运动
+        - 8: 终止机械臂运动
+        - Q: 退出程序
+        
+2025-10-21T21:48:15.503720Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:66] ===== 阀门操作状态机启动 =====
+2025-10-21T21:48:15.504601Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:89] 初始状态: 系统准备就绪
+2025-10-21T21:48:15.506042Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:74] 状态转移: INIT -> APPROACH_VALVE
+2025-10-21T21:48:15.612044Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:94] ===== 状态: 接近阀门 =====
+2025-10-21T21:48:15.612161Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:95] APPROACH_POS_LEFT阀门点位: [152.647, -376.968, 578.17, -118.288, -43.776, -157.63]
+2025-10-21T21:48:15.612214Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:96] APPROACH_POS_RIGHT阀门点位: [-152.237, -367.707, 565.646, -115.048, 50.056, 153.939]
+2025-10-21T21:48:15.612244Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:99] ===== 创建arm_task =====
+2025-10-21T21:48:15.612281Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:110] ===== 创建hand_task =====
+2025-10-21T21:48:15.612313Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:114] ===== 启动arm_task、hand_task =====
+2025-10-21T21:48:15.612356Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-10-21T21:48:16.623987Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/state_machine.py:107] 手部预抓任务开始执行
+2025-10-21T21:48:16.653834Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:48:16.673879Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-10-21T21:48:16.700728Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:48:16.706365Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-10-21T21:48:16.755372Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:48:16.765814Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 1, duration: 3000 }
+2025-10-21T21:48:16.786742Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:79] 开始pre_grasp运动...
+2025-10-21T21:48:17.216550Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/hand_controller.py:84] pre_grasp运动完成...
+2025-10-21T21:48:17.634321Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:53] ===== 系统清理 =====
+2025-10-21T21:48:17.649404Z[ERROR][/usr/lib/python3.10/asyncio/base_events.py:1758] unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<main() done, defined at /home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:12> exception=AttributeError("'RPC' object has no attribute 'CloseRPC'")>
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 636, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 603, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1871, in _run_once
+    event_list = self._selector.select(timeout)
+  File "/usr/lib/python3.10/selectors.py", line 469, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py", line 47, in main
+    await asyncio.gather(*tasks)
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py", line 54, in main
+    await asyncio.gather(
+  File "/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/controllers/arm_controller.py", line 192, in disconnect
+    self.left_robot.CloseRPC()
+AttributeError: 'RPC' object has no attribute 'CloseRPC'
+2025-10-21T21:48:18.304236Z[INFO][/home/dell/ding_ws/src/UBUNTU-copy/Data-Record/main_controller.py:69] 程序被用户中断

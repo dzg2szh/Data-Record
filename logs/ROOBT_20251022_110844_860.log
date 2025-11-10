@@ -1,0 +1,3 @@
+2025-10-22T11:08:44.860550Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-10-22T11:08:44.952927Z[INFO][/opt/ros/noetic/lib/python3/dist-packages/rospy/topics.py:1132] topicmanager initialized
+2025-10-22T11:08:44.956608Z[INFO][/opt/ros/noetic/lib/python3/dist-packages/rospy/core.py:560] signal_shutdown [atexit]

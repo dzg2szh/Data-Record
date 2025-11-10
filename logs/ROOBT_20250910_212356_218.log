@@ -1,0 +1,327 @@
+2025-09-10T21:23:56.218825Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-09-10T21:23:56.274914Z[INFO][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:15] ===== 双机械臂控制系统启动 =====
+2025-09-10T21:23:56.275105Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:17] 连接左臂机器人: 192.168.58.3
+2025-09-10T21:23:57.282720Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:20] 连接右臂机器人: 192.168.58.2
+2025-09-10T21:23:58.336517Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:26] left_robot速度: 3
+2025-09-10T21:23:58.336989Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:27] right_robot速度: 3
+2025-09-10T21:23:58.338169Z[INFO][src/stark/config.rs:30] Logging initialized with level: Info
+2025-09-10T21:23:58.338573Z[INFO][src/stark/config.rs:42] StarkSDK initialized, fw_type: Revo1Basic, protocol_type: Modbus
+2025-09-10T21:23:58.338906Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:55] 打开左手设备: /dev/ttyUSB0
+2025-09-10T21:23:58.342216Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:58] 打开右手设备: /dev/ttyUSB1
+2025-09-10T21:23:58.344314Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:23:58.346306Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:23:58.361105Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-09-10T21:23:58.361681Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:121] 灵巧手 1 力量等级: ForceLevel.Full
+2025-09-10T21:23:58.362132Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:19] 键盘注册的机器人：[<Robot.RPC object at 0x7f1a7fe28400>, <Robot.RPC object at 0x7f1a7fe28be0>]
+2025-09-10T21:23:58.362460Z[INFO][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:31] 机械臂控制器已注册到键盘控制器
+2025-09-10T21:23:58.362936Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:65] 启动键盘监听器
+2025-09-10T21:23:58.363240Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:76] 
+        === 机械臂控制系统操作指南 ===
+        按键功能:
+        - 0: 继续机械臂运动
+        - 7: 暂停机械臂运动
+        - 8: 终止机械臂运动
+        - Q: 退出程序
+        
+2025-09-10T21:23:58.364439Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:66] ===== 阀门操作状态机启动 =====
+2025-09-10T21:23:58.366141Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:89] 初始状态: 系统准备就绪
+2025-09-10T21:23:58.367208Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: INIT -> APPROACH_VALVE
+2025-09-10T21:23:58.470175Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:94] ===== 状态: 接近阀门 =====
+2025-09-10T21:23:58.475454Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:95] APPROACH_POS_LEFT阀门点位: [152.647, -376.968, 578.17, -118.288, -43.776, -157.63]
+2025-09-10T21:23:58.475652Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:96] APPROACH_POS_RIGHT阀门点位: [-152.237, -367.707, 565.646, -115.048, 50.056, 153.939]
+2025-09-10T21:23:58.475839Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:99] ===== 创建arm_task =====
+2025-09-10T21:23:58.475987Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:110] ===== 创建hand_task =====
+2025-09-10T21:23:58.486293Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:114] ===== 启动arm_task、hand_task =====
+2025-09-10T21:23:58.486742Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-09-10T21:23:59.490123Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:107] 手部预抓任务开始执行
+2025-09-10T21:23:59.507586Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:23:59.536923Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:23:59.590071Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:32] Turbo mode: disabled
+2025-09-10T21:23:59.595397Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:32] Turbo mode: disabled
+2025-09-10T21:23:59.655276Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:23:59.677176Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:23:59.687586Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:79] 开始pre_grasp运动...
+2025-09-10T21:24:03.480271Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:84] pre_grasp运动完成...
+2025-09-10T21:24:07.032272Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:69] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:24:08.035800Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: APPROACH_VALVE -> GRASP_VALVE
+2025-09-10T21:24:08.147368Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:133] ===== 状态: 抓取阀门 1 =====
+2025-09-10T21:24:08.158576Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:24:08.169127Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:24:08.215698Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:32] Turbo mode: disabled
+2025-09-10T21:24:08.244851Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:32] Turbo mode: disabled
+2025-09-10T21:24:08.286258Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:24:08.318521Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:24:08.323943Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:86] 开始grasp运动...
+2025-09-10T21:24:10.645998Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:91] grasp运动完成...
+2025-09-10T21:24:11.698704Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: GRASP_VALVE -> ROTATE_VALVE
+2025-09-10T21:24:11.828630Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:144] ===== 状态: 旋转阀门 1 =====
+2025-09-10T21:24:11.828858Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-09-10T21:24:26.994605Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.016873Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:27.480160Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.526924Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.533301Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:24:27.539364Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_VALVE -> RELEASE_VALVE
+2025-09-10T21:24:27.560370Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.578033Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.607051Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.651747Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.665475Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:156] ===== 状态: 释放阀门 1 =====
+2025-09-10T21:24:27.680200Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.680506Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:24:27.691610Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:24:27.692400Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.698961Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:27.751449Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.774158Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.774421Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:32] Turbo mode: disabled
+2025-09-10T21:24:27.798179Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:32] Turbo mode: disabled
+2025-09-10T21:24:27.815239Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.830316Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:27.830549Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.836802Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:24:27.853546Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.877238Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.878034Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:44] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:24:27.883906Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:27.884265Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:93] 开始pre_release运动...
+2025-09-10T21:24:27.884410Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:94] PRE_RELEASE_POS:[20, 100, 30, 30, 0, 0]
+2025-09-10T21:24:27.884562Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:27.908983Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.939448Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.968855Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:27.996956Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.044810Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.064632Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.107593Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.125241Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.159042Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.201193Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.210274Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.265854Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.271354Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.304543Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.315572Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.326560Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.347501Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.358977Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.364853Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.385550Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.400247Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.400546Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.446592Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.458553Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.506432Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.511802Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.529449Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.555338Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.586322Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.586798Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.605139Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.625131Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.664891Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.676694Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.694564Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.714624Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.714950Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.724433Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.730500Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.750349Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.770292Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.770434Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.770676Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.806741Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.829748Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.850465Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.861916Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.862489Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.862853Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.873938Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.880658Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.904957Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.906852Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:28.934065Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:28.934342Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:28.964187Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.010356Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.046632Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.057112Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.088651Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.131881Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.145404Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.178271Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.191199Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.200934Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.206393Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.207056Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.239078Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.275281Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.305496Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.326861Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.340107Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.346200Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.351496Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.366545Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.386943Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.423471Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.429235Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.429387Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.461933Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.468531Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.492571Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.503598Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.517302Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.517754Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.549938Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.555642Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.566873Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.577844Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.596019Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.626494Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.627476Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.658231Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.676734Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.689080Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.736522Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.761618Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.782149Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.782702Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.784142Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.807276Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.835411Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.840980Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.874405Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.879807Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.880597Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.896563Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:29.910164Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.945935Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.963793Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:29.987282Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.988323Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:29.988648Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.004860Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.010500Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:30.011092Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.028975Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.042054Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:30.053937Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.092095Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.114219Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.127383Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.134153Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:99] pre_release运动完成...
+2025-09-10T21:24:30.140823Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.174050Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.227572Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.237845Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.238112Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.244566Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:30.261162Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.266771Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.272027Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.309897Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.330749Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.355084Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.355679Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.355787Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:30.406927Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.420298Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.443436Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:30.443768Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.449963Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.462704Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.485981Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.511301Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.542607Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.542993Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.565208Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.597501Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.621478Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:30.640655Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.668507Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.691637Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.721765Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.742268Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.786469Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.820373Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.842809Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.867421Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.903930Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.928860Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:30.962377Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.006576Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.016633Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.035390Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.046523Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.076463Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.106352Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.117324Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.117699Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.139241Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.139432Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.139550Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.144740Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.165366Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.176017Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.206410Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.220201Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: RELEASE_VALVE -> MOVE_UP
+2025-09-10T21:24:31.226546Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.242886Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.257236Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.262552Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.290119Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.290650Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.313651Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.320078Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.326354Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:179] ===== 状态: 抬高手臂3cm =====
+2025-09-10T21:24:31.326498Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:83] 开始双臂协同---直线---运动...
+2025-09-10T21:24:31.327188Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.327317Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.327422Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Request-sent
+2025-09-10T21:24:31.346911Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:50] 系统异常: Request-sent
+Traceback (most recent call last):
+  File "/home/dzy/jaye_ws/src/Data-Record/main_controller.py", line 47, in main
+    await asyncio.gather(*tasks)
+  File "/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py", line 70, in run
+    next_state = await self.STATES[self.current_state]()
+  File "/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py", line 180, in state_move_up
+    success = await self.arm_ctrl.dual_move_linear(UP_POS_LEFT, UP_JOINT_LEFT, UP_POS_RIGHT, UP_JOINT_RIGHT)
+  File "/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py", line 89, in dual_move_linear
+    rtnLeft, rtnRight = await asyncio.gather(left_task, right_task)
+  File "/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py", line 54, in _async_move_arm_linear
+    return await loop.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py", line 56, in <lambda>
+    lambda: robot.MoveL(desc_pos=target_pos, tool=TOOL, user=USER, joint_pos=joint, vel=VEL, blendR=BLENDR)
+  File "Robot.py", line 377, in Robot.RPC.log_call.wrapper
+  File "Robot.py", line 157, in Robot.xmlrpc_timeout.wrapper
+  File "Robot.py", line 672, in Robot.RPC.MoveL
+  File "/usr/lib/python3.10/xmlrpc/client.py", line 1122, in __call__
+    return self.__send(self.__name, args)
+  File "/usr/lib/python3.10/xmlrpc/client.py", line 1464, in __request
+    response = self.__transport.request(
+  File "/usr/lib/python3.10/xmlrpc/client.py", line 1166, in request
+    return self.single_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.10/xmlrpc/client.py", line 1178, in single_request
+    http_conn = self.send_request(host, handler, request_body, verbose)
+  File "/usr/lib/python3.10/xmlrpc/client.py", line 1284, in send_request
+    connection.putrequest("POST", handler, skip_accept_encoding=True)
+  File "/usr/lib/python3.10/http/client.py", line 1120, in putrequest
+    raise CannotSendRequest(self.__state)
+http.client.CannotSendRequest: Request-sent
+2025-09-10T21:24:31.385299Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.487479Z[INFO][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:53] ===== 系统清理 =====
+2025-09-10T21:24:31.496867Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.502636Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.515354Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Idle
+2025-09-10T21:24:31.516453Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.523942Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.524199Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Executor shutdown has been called
+2025-09-10T21:24:31.534943Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Executor shutdown has been called
+2025-09-10T21:24:31.535301Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Executor shutdown has been called
+2025-09-10T21:24:31.535424Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Executor shutdown has been called
+2025-09-10T21:24:31.546499Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion
+2025-09-10T21:24:31.547380Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Executor shutdown has been called
+2025-09-10T21:24:31.552587Z[ERROR][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:61] 命令失败: StopMotion | 错误: Executor shutdown has been called
+2025-09-10T21:24:31.552796Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:41] 执行命令: StopMotion

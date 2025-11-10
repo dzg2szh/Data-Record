@@ -1,0 +1,166 @@
+import os
+import sys
+
+# =============== 路径配置 ===============
+BASE_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
+print(f"BASE_PATH = {BASE_PATH}")
+ROBOT_SDK_PATH = BASE_PATH + "/fairino-python-sdk-master/linux/fairino"
+HAND_LIB_PATH = BASE_PATH + "/Revo1-New/python/revo1"
+print(f"ROBOT_SDK_PATH = {ROBOT_SDK_PATH}")
+print(f"HAND_LIB_PATH = {HAND_LIB_PATH}")
+# 添加系统路径
+sys.path.insert(0, ROBOT_SDK_PATH)
+sys.path.insert(0, HAND_LIB_PATH)
+
+from revo1_utils import *
+
+
+
+
+
+# =============== 设备配置 ===============
+ROBOT_LEFT_IP = '192.168.58.3'
+ROBOT_RIGHT_IP = '192.168.58.2'
+
+LEFT_PORT = "/dev/ttyUSB0"
+RIGHT_PORT = "/dev/ttyUSB1"
+LEFT_ID = 1
+RIGHT_ID = 1
+BAUDRATE = libstark.Baudrate.Baud115200
+
+
+# =============== 机械臂原点点位 ===============
+HOME_POS_LEFT = [95.296, -221.072, 798.412, -130.466, -75.654, -112.346]
+HOME_POS_RIGHT = [-122.293, -75.731, 788.552, -19.819, 65.286, -124.525]
+
+# =============== 灵巧手参数 ===============
+PRE_GRASP_POS = [20, 100, 35, 35, 0, 0]
+GRASP_POS = [80, 100, 80, 80, 0, 0]
+PRE_RELEASE_POS = [20, 100, 30, 30, 0, 0]
+RELEASE_POS = [0, 0, 0, 0, 0, 0]
+FORCE_LEVEL = libstark.ForceLevel.Normal
+PRE_GRASP_SPEED = 40
+GRASP_SPEED = 50
+PRE_RELEASE_SPEED = 30
+RELEASE_SPEED = 50
+GRASP_TIMEOUT = 1.0
+
+
+
+
+# =============== 阀门点位 ===============
+# 阀门第一圈接触点位
+APPROACH_POS_LEFT=[152.647, -376.968, 578.170, -118.288, -43.776, -157.630]
+APPROACH_POS_RIGHT=[-152.237, -367.707, 565.646, -115.048, 50.056, 153.939]
+# 阀门第一圈圆弧点位
+# 位置 + 关节
+# 左臂
+# 途径点
+ARC_POS_LEFT2=[189.603, -380.664, 578.170, -118.288, -43.778, -167.630]
+ARC_JOINT_LEFT2=[-37.969, 	-92.706, 	-69.875, 	-233.553, 	-35.470, 	163.322]
+# 终点
+ARC_POS_LEFT3=[333.970, -482.551, 578.170, -118.288, -43.778, 143.370]
+ARC_JOINT_LEFT3=[-36.429, 	-109.569,	-51.086, 	-153.394, 	28.428, 	90.306]
+# 右臂
+# 途径点
+ARC_POS_RIGHT2=[-113.602,  -370.696,    565.647,  -115.048,   50.056,    143.939     ]
+ARC_JOINT_RIGHT2=[-86.782, -69.720,-118.361,-8.606,71.198,58.332               ]
+# 终点
+ARC_POS_RIGHT3=[41.393, -476.910,   565.646,   -115.048,   50.056,   93.939          ]
+ARC_JOINT_RIGHT3=[-60.639,-84.292,-88.169,-116.943,16.750,163.009  ]
+
+
+
+
+# 双臂提高3cm点位：直线运动
+# # 左臂
+UP_POS_LEFT=[333.970, -482.551, 608.170, -118.288, -43.778, 143.370]
+UP_JOINT_LEFT=[-36.429, -111.641, -43.470, -158.942, 28.408, 90.305]
+# 右臂
+UP_POS_RIGHT=[41.393, -476.910,   595.646,   -115.048,   50.056,   93.939          ]
+UP_JOINT_RIGHT=[-60.639, -84.976, -83.140, -121.294, 16.749, 163.006]
+
+
+
+# 阀门第二圈途经点(类似逆回归)，需要考虑“双臂提高3cm点位”->更改Z和joint！！！
+# 位置 +关节
+# 左臂          (采用：ARC_POS_LEFT2左臂10度)+左臂-60度(终点)
+# 途径点    
+# ARC_POS_LEFT2_SECOND=[189.603, -380.664, 608.170, -118.288, -43.778, -167.630]
+# ARC_JOINT_LEFT2_SECOND=[-37.969, -94.195, -63.660, -238.283, -35.489, 163.321]
+# # 终点
+# ARC_POS_LEFT3_SECOND=[-33.167, -481.189, 608.170, -118.288, -43.777, -97.630   ]
+# ARC_JOINT_LEFT3_SECOND=[-91.841, -87.414, -94.458, -37.637, 147.440, -82.216   ]
+# # 右臂          采用：ARC_POS_LEFT2(右臂10度)+右臂-60度(终点)
+# # 途径点    
+# ARC_POS_RIGHT2_SECOND=[-113.602,  -370.696,    595.647,  -115.048,   50.056,    143.939     ]
+# ARC_JOINT_RIGHT2_SECOND=[-86.782, -69.265, -114.273, -13.156, 71.200, 58.331]
+# # 终点
+# ARC_POS_RIGHT3_SECOND=[-343.635, -480.804, 595.647, -115.049, 50.062, -146.061]
+# ARC_JOINT_RIGHT3_SECOND=[-124.992, -102.911, -70.106, -92.199, 164.172, -32.209]
+
+# 左臂          (采用：ARC_POS_LEFT2左臂10度)+左臂5度(终点)
+# 途径点    
+ARC_POS_LEFT2_SECOND=[189.603, -380.664, 608.170, -118.288, -43.778, -167.630]
+ARC_JOINT_LEFT2_SECOND=[-37.969, -94.195, -63.660, -238.283, -35.489, 163.321]
+# 终点
+ARC_POS_LEFT3_SECOND=[171.206, -378.012, 608.17, -118.288, -43.78, -162.631   ]
+ARC_JOINT_LEFT3_SECOND=[-40.437, -72.328, -107.967, -30.659, 41.700, -23.297   ]
+# 右臂          采用：ARC_POS_LEFT2(右臂10度)+右臂-10度(终点)
+# 途径点    
+ARC_POS_RIGHT2_SECOND=[-113.602,  -370.696,    595.647,  -115.048,   50.056,    143.939     ]
+ARC_JOINT_RIGHT2_SECOND=[-86.782, -69.265, -114.273, -13.156, 71.200, 58.331]
+# 终点
+ARC_POS_RIGHT3_SECOND=[-190.809, -371.485, 595.624, -115.062, 50.056, 163.928]
+ARC_JOINT_RIGHT3_SECOND=[-108.032, -76.422, -109.374, -11.121, 110.827, 46.644]
+
+
+
+# 双臂下降3cm点位：直线运动
+# 左臂      对应-60度
+# DOWN_POS_LEFT=[-33.167, -481.189, 578.170, -118.288, -43.777, -97.630   ]
+# DOWN_JOINT_LEFT=[-91.840, -87.702, -98.543, -33.259, 147.459, -82.217]
+# # 右臂      对应-60度
+# DOWN_POS_RIGHT=[-343.635, -480.804, 565.647, -115.049, 50.062, -146.061  ]
+# DOWN_JOINT_RIGHT=[-124.992, -102.557, -74.907, -87.745, 164.170, -32.208]
+
+# 左臂      对应5度
+DOWN_POS_LEFT=[171.206, -378.012, 578.17, -118.288, -43.78, -162.631   ]
+DOWN_JOINT_LEFT=[-40.437, -72.516, -112.197, -26.241, 41.702, -23.297]
+# 右臂      对应-10度
+DOWN_POS_RIGHT=[-190.809, -371.485, 565.624, -115.062, 50.056, 163.928  ]
+DOWN_JOINT_RIGHT=[-108.032,	-77.031, -113.312, -6.564, 110.828, 46.645]
+
+
+
+
+# 没问题！！！
+# 阀门第三圈途经点(类似逆回归)
+# 位置 +关节
+# 左臂          采用第一圈的点
+# 途径点
+ARC_POS_LEFT2_THIRD=ARC_POS_LEFT2
+ARC_JOINT_LEFT2_THIRD=ARC_JOINT_LEFT2
+# 终点
+ARC_POS_LEFT3_THIRD=ARC_POS_LEFT3
+ARC_JOINT_LEFT3_THIRD=ARC_JOINT_LEFT3
+# 右臂          采用第一圈的点
+# 途径点
+ARC_POS_RIGHT2_THIRD=ARC_POS_RIGHT2
+ARC_JOINT_RIGHT2_THIRD=ARC_JOINT_RIGHT2
+# 终点
+ARC_POS_RIGHT3_THIRD=ARC_POS_RIGHT3
+ARC_JOINT_RIGHT3_THIRD=ARC_JOINT_RIGHT3
+
+
+# 阀门圈数
+VALVE_POINTS = 2
+
+
+# =============== 机械臂参数 ===============
+TOOL = 0
+USER = 0
+BLENDT = -1
+ARM_SPEED = 3
+BLENDR = -1.0
+VEL = 100

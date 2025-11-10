@@ -1,0 +1,126 @@
+2025-09-10T21:01:10.770955Z[INFO][src/python/py_mod.rs:15] bc_stark_sdk version: 0.8.2
+2025-09-10T21:01:10.824796Z[INFO][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:15] ===== 双机械臂控制系统启动 =====
+2025-09-10T21:01:10.825022Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:17] 连接左臂机器人: 192.168.58.3
+2025-09-10T21:01:11.835226Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:20] 连接右臂机器人: 192.168.58.2
+2025-09-10T21:01:12.881810Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:26] left_robot速度: 3
+2025-09-10T21:01:12.882016Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:27] right_robot速度: 3
+2025-09-10T21:01:12.882195Z[INFO][src/stark/config.rs:30] Logging initialized with level: Info
+2025-09-10T21:01:12.882330Z[INFO][src/stark/config.rs:42] StarkSDK initialized, fw_type: Revo1Basic, protocol_type: Modbus
+2025-09-10T21:01:12.882454Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:54] 打开左手设备: /dev/ttyUSB0
+2025-09-10T21:01:12.884330Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:57] 打开右手设备: /dev/ttyUSB1
+2025-09-10T21:01:12.885653Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:01:12.885852Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:01:12.898647Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:120] 灵巧手 1 力量等级: ForceLevel.Full
+2025-09-10T21:01:12.898919Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:120] 灵巧手 1 力量等级: ForceLevel.Full
+2025-09-10T21:01:12.899120Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:19] 键盘注册的机器人：[<Robot.RPC object at 0x7f9becf3ccd0>, <Robot.RPC object at 0x7f9becf3d4e0>]
+2025-09-10T21:01:12.899246Z[INFO][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:31] 机械臂控制器已注册到键盘控制器
+2025-09-10T21:01:12.899837Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:65] 启动键盘监听器
+2025-09-10T21:01:12.899982Z[INFO][/home/dzy/jaye_ws/src/Data-Record/utils/keyboard_utils.py:76] 
+        === 机械臂控制系统操作指南 ===
+        按键功能:
+        - 0: 继续机械臂运动
+        - 7: 暂停机械臂运动
+        - 8: 终止机械臂运动
+        - Q: 退出程序
+        
+2025-09-10T21:01:12.900876Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:66] ===== 阀门操作状态机启动 =====
+2025-09-10T21:01:12.901049Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:89] 初始状态: 系统准备就绪
+2025-09-10T21:01:12.901285Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: INIT -> APPROACH_VALVE
+2025-09-10T21:01:13.003159Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:94] ===== 状态: 接近阀门 =====
+2025-09-10T21:01:13.003335Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:95] APPROACH_POS_LEFT阀门点位: [152.647, -376.968, 578.17, -118.288, -43.776, -157.63]
+2025-09-10T21:01:13.003441Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:96] APPROACH_POS_RIGHT阀门点位: [-152.237, -367.707, 565.646, -115.048, 50.056, 153.939]
+2025-09-10T21:01:13.003870Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:99] ===== 创建arm_task =====
+2025-09-10T21:01:13.003993Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:110] ===== 创建hand_task =====
+2025-09-10T21:01:13.004095Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:114] ===== 启动arm_task、hand_task =====
+2025-09-10T21:01:13.004206Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-09-10T21:01:14.014848Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:107] 手部预抓任务开始执行
+2025-09-10T21:01:14.024692Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:01:14.041108Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:01:14.084099Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:01:14.161091Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:01:14.205413Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:01:14.262406Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:01:14.267685Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:78] 开始pre_grasp运动...
+2025-09-10T21:01:17.856118Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:83] pre_grasp运动完成...
+2025-09-10T21:01:21.518485Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:69] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:01:22.528118Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: APPROACH_VALVE -> GRASP_VALVE
+2025-09-10T21:01:22.643602Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:133] ===== 状态: 抓取阀门 1 =====
+2025-09-10T21:01:22.648981Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:01:22.649607Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:01:22.709530Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:01:22.714813Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:01:22.766926Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:01:22.780235Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:01:22.780433Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:85] 开始grasp运动...
+2025-09-10T21:01:25.126729Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:90] grasp运动完成...
+2025-09-10T21:01:26.202454Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: GRASP_VALVE -> ROTATE_VALVE
+2025-09-10T21:01:26.317067Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:144] ===== 状态: 旋转阀门 1 =====
+2025-09-10T21:01:26.322331Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-09-10T21:02:05.281164Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:02:05.281346Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_VALVE -> RELEASE_VALVE
+2025-09-10T21:02:05.386812Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:156] ===== 状态: 释放阀门 1 =====
+2025-09-10T21:02:05.411027Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:02:05.417200Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:02:05.446258Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:02:05.460994Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:02:05.517895Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:02:05.523631Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:02:05.539131Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:92] 开始pre_release运动...
+2025-09-10T21:02:05.544892Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:93] PRE_RELEASE_POS:[20, 100, 30, 30, 0, 0]
+2025-09-10T21:02:07.716196Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:98] pre_release运动完成...
+2025-09-10T21:02:08.778413Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: RELEASE_VALVE -> MOVE_UP
+2025-09-10T21:02:08.886411Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:179] ===== 状态: 抬高手臂3cm =====
+2025-09-10T21:02:08.901783Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:83] 开始双臂协同---直线---运动...
+2025-09-10T21:02:10.444154Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:91] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:02:10.452595Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: MOVE_UP -> ROTATE_NEXT
+2025-09-10T21:02:10.603734Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:185] ===== 状态: 逆时针旋转阀门 =====
+2025-09-10T21:02:10.603958Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-09-10T21:02:56.053129Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:02:56.058389Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_NEXT -> MOVE_DOWN
+2025-09-10T21:02:56.165438Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:192] ===== 状态: 降低手臂3cm =====
+2025-09-10T21:02:56.170743Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:83] 开始双臂协同---直线---运动...
+2025-09-10T21:02:57.747393Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:91] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:02:57.752644Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: MOVE_DOWN -> GRASP_VALVE
+2025-09-10T21:02:57.863541Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:133] ===== 状态: 抓取阀门 2 =====
+2025-09-10T21:02:57.869069Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:02:57.887386Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:02:57.921216Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:02:57.957394Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:02:57.997797Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:02:58.049124Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:02:58.049432Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:85] 开始grasp运动...
+2025-09-10T21:03:00.295266Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:90] grasp运动完成...
+2025-09-10T21:03:01.349566Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: GRASP_VALVE -> ROTATE_VALVE
+2025-09-10T21:03:01.459823Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:144] ===== 状态: 旋转阀门 2 =====
+2025-09-10T21:03:01.465057Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:73] 开始双臂协同---圆弧---运动...
+2025-09-10T21:03:46.912479Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:79] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:03:46.917731Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: ROTATE_VALVE -> RELEASE_VALVE
+2025-09-10T21:03:47.022774Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:156] ===== 状态: 释放阀门 2 =====
+2025-09-10T21:03:47.048673Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:03:47.064114Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:03:47.122980Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:03:47.128275Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:03:47.177566Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:03:47.183697Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:03:47.184119Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:92] 开始pre_release运动...
+2025-09-10T21:03:47.189364Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:93] PRE_RELEASE_POS:[20, 100, 30, 30, 0, 0]
+2025-09-10T21:03:49.541808Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:98] pre_release运动完成...
+2025-09-10T21:03:50.630065Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: RELEASE_VALVE -> RETURN_HOME
+2025-09-10T21:03:50.741827Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:203] ===== 状态: 返回初始位置 =====
+2025-09-10T21:03:50.742001Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:206] ===== 创建arm_task =====
+2025-09-10T21:03:50.742120Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:217] ===== 创建hand_task =====
+2025-09-10T21:03:50.742266Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:221] ===== 启动arm_task、hand_task =====
+2025-09-10T21:03:50.742925Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:63] 开始双臂协同---点到点---运动...
+2025-09-10T21:03:54.749851Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:214] 手部返回释放任务开始执行
+2025-09-10T21:03:54.761737Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:03:54.767210Z[INFO][src/stark/api.rs:1823] set_force_level: Full
+2025-09-10T21:03:54.800555Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:03:54.822490Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:30] Turbo mode: enabled
+2025-09-10T21:03:54.895593Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:03:54.897129Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:43] Turbo conf: TurboConfig { interval: 2000, duration: 3000 }
+2025-09-10T21:03:54.897248Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:100] 开始release运动...
+2025-09-10T21:03:54.897341Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:101] RELEASE_POS:[0, 0, 0, 0, 0, 0]
+2025-09-10T21:03:57.634526Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/hand_controller.py:106] pre_release运动完成...
+2025-09-10T21:04:11.385895Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/arm_controller.py:69] 左臂结果: 0 | 右臂结果: 0
+2025-09-10T21:04:11.386466Z[INFO][/home/dzy/jaye_ws/src/Data-Record/controllers/state_machine.py:74] 状态转移: RETURN_HOME -> COMPLETE
+2025-09-10T21:04:11.386629Z[INFO][/home/dzy/jaye_ws/src/Data-Record/main_controller.py:53] ===== 系统清理 =====
